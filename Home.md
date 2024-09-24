@@ -34,6 +34,10 @@
 5- sim
 
 6-ajudar o publico
+
+7-não temos concorrentes, nosso principal objetivo é ajudar os mais necessitados.
+
+8-
  
 
 
