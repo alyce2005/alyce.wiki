@@ -17,4 +17,18 @@
 
 9-qual o prazo de lançamento do produto?
 
-10-vamos fazer um contrato ok?
+10-vamos fazer um contrato ok?                                
+
+
+                                                 desenvolvimento 
+                                
+
+           1-
+
+
+
+
+
+
+
+
